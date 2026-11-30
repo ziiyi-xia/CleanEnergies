@@ -21,13 +21,12 @@ class CleanLogin : AppCompatActivity() {
     }
 
     fun openMain(v: View) {
-
+        val intent = Intent(this, CleanLanding::class.java)
+        startActivity(intent)
     }
 
-
     fun openSignup(v: View) {
-        val intent = Intent(this, Signup::class.java)
+        val intent = Intent(this, CleanLanding::class.java)
         startActivity(intent)
     }
 }
-
